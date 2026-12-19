@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Niranjan — Vibe Coder &amp; Video Editor</title>
+  <meta name="description" content="Explore Niranjan’s interactive web projects, video edits and motion design. Get in touch for freelance web design and CapCut editing.">
+  <meta name="theme-color" content="#fffdf6">
+  <meta property="og:title" content="Niranjan — Vibe Coder &amp; Video Editor">
+  <meta property="og:description" content="Interactive web projects and video edits. Play a beat, pick a palette or watch my concept reel.">
+  <meta property="og:image" content="https://niranjan-codes-and-cuts.netlify.app/media/turn/beat12.webp">
+  <link rel="icon" href="mark.svg">
+  <link rel="preload" as="font" href="fonts/dm-sans.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="fonts/archivo.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="media/turn/beat12.webp">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="home">
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <symbol id="spark" viewBox="0 0 40 40"><path fill="currentColor" d="M20 0C23 14 25 17 40 20 26 22 23 26 20 40 17 26 14 23 0 20 14 17 17 14 20 0Z"/></symbol>
+    <symbol id="grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15">
+      <rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>
+    </symbol>
+    <symbol id="play-icon" viewBox="0 0 24 24"><path d="M6 4.85c0-1.1 1.22-1.8 2.18-1.24l12.05 7.14a1.45 1.45 0 0 1 0 2.5L8.18 20.4A1.45 1.45 0 0 1 6 19.15Z" fill="currentColor"/></symbol>
+    <symbol id="over" viewBox="0 0 100 14"><path d="M2 10C32 0 72 0 98 7 77 6 31 10 15 12Z" fill="#ffcf18"/></symbol>
+    <symbol id="message" viewBox="0 0 24 24"><path d="M20.85 11.45c0 5.1-3.8 8.67-8.82 8.67a9.1 9.1 0 0 1-4.16-.88L3 20.75l1.35-4.67a8.7 8.7 0 0 1-1.28-4.63c0-4.77 3.94-8.41 8.94-8.41s8.84 3.64 8.84 8.41Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" fill="none"/><path d="M7.9 11.8h.15M11.9 11.8h.15M15.9 11.8h.15" stroke="currentColor" stroke-linecap="round" stroke-width="2.4"/></symbol>
+    <symbol id="rays" viewBox="0 0 52 48"><path d="M6 27 1 8M20 30 30 3M32 42l18-11" stroke="currentColor" stroke-width="4.7" stroke-linecap="round" fill="none"/></symbol>
+    <symbol id="burst" viewBox="0 0 32 32" stroke="currentColor" stroke-width="5.4"><path d="M16 0v32M0 16h32M5 5l22 22M5 27 27 5"/></symbol>
+  </defs>
+</svg>
+<a class="skip" href="#work">Skip to work</a>
+<main>
+<div class="intro">
+  <header class="wrap">
+    <a class="brand" href="#home"><img src="mark.svg" width="45" height="44" alt="">Niranjan<span>.</span></a>
+    <nav id="navigation" aria-label="Main navigation">
+      <a href="#home" aria-current="page">Home<svg aria-hidden="true"><use href="#over"/></svg></a>
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+    </nav>
+    <a class="pill talk" href="#contact">Let’s talk<svg aria-hidden="true"><use href="#message"/></svg></a>
+    <button type="button" class="menu" aria-label="Open menu" aria-controls="navigation" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <section class="hero wrap" aria-labelledby="headline">
+    <div class="pitch">
+      <div class="hello"><svg aria-hidden="true"><use href="#rays"/></svg>Hey, I’m Niranjan!</div>
+      <h1 id="headline">Vibe Coder<span>.</span><br>Video <span class="marked">Editor<span>.</span>
+        <svg viewBox="0 0 360 43" preserveAspectRatio="none" aria-hidden="true"><path d="M3 31C83 9 195-1 327 8Q345 10 357 18C264 14 183 18 52 38L66 32 11 38Z"/><path d="M103 38Q222 10 344 21L325 27Q240 22 103 40Z"/></svg>
+      </span></h1>
+      <p>I build interactive websites and turn raw footage into punchy video edits with CapCut.</p>
+      <div class="actions">
+        <a class="pill primary" href="#work"><svg aria-hidden="true"><use href="#grid"/></svg>View my work</a>
+        <button class="watch" data-project="reel"><span class="circle"><svg aria-hidden="true"><use href="#play-icon"/></svg></span>Watch showreel</button>
+      </div>
+    </div>
+    <div class="scene">
+      <div class="shadow"></div>
+      <div class="face"><button type="button" id="turn" aria-label="Turn the 3D headphone mascot"><img id="beat" width="840" height="840" draggable="false" src="media/turn/beat12.webp" alt="A smiling yellow monitor wearing headphones" fetchpriority="high"></button></div>
+      <div class="float key"><img width="400" height="400" src="media/code.webp" alt=""></div>
+      <div class="float clap"><img width="400" height="400" src="media/clapper.webp" alt=""></div>
+      <div class="float play"><img width="400" height="400" src="media/play.webp" alt=""></div>
+      <svg class="glint g1" aria-hidden="true"><use href="#spark"/></svg>
+      <svg class="glint g2" aria-hidden="true"><use href="#spark"/></svg>
+      <svg class="glint g3" aria-hidden="true"><use href="#spark"/></svg>
+      <svg class="glint g4" aria-hidden="true"><use href="#spark"/></svg>
+      <svg class="glint lines" aria-hidden="true"><use href="#rays"/></svg>
+    </div>
+  </section>
+</div>
+  <div class="tape" aria-label="Vibe coding, video editing, web design, CapCut and motion graphics">
+    <div class="marquee" aria-hidden="true">
+      <div class="skills">
+        <span><svg viewBox="0 0 36 36"><path d="m11 10-8 8 8 8m14-16 8 8-8 8M21 5l-6 26"/></svg>Vibe Coding</span>
+        <svg><use href="#burst"/></svg>
+        <span><svg viewBox="0 0 36 36"><rect x="3" y="5" width="30" height="26" rx="3"/><path d="M10 5v26M26 5v26M3 13h7m16 0h7M3 22h7m16 0h7m-23-4.5h16"/></svg>Video Editing</span>
+        <svg><use href="#burst"/></svg>
+        <span><svg viewBox="0 0 36 36"><path d="m4 4 27 11-11 4-4 12Z" fill="none"/><path d="m20 19 11 11"/></svg>Web Design</span>
+        <svg><use href="#burst"/></svg>
+        <span><svg viewBox="0 0 36 36"><path d="M33 5 4 24v3.5q0 1.5 2 1.5h27M3 7h27q2 0 2 2v3L3 31M5 8l26 20" stroke-width="3.5"/></svg>CapCut</span>
+        <svg><use href="#burst"/></svg>
+        <span><svg viewBox="0 0 36 36"><path d="m22 6 12 12-12 12-12-12Z M3 18h1m-2-7h7m-7 14h7"/></svg>Motion Graphics</span>
+        <svg><use href="#burst"/></svg>
+      </div>
+    </div>
+  </div>
+  <section class="wrap block" id="work">
+    <div class="section-top">
+      <h2>Selected work<span>.</span></h2>
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button aria-pressed="true" data-filter="all">All</button>
+        <button aria-pressed="false" data-filter="code">Coding</button>
+        <button aria-pressed="false" data-filter="video">Video edits</button>
+      </div>
+    </div>
+    <div class="projects">
+      <button class="project" data-kind="code" data-project="beats">
+        <span class="cover beats-cover" aria-hidden="true"><span class="pad-device"><span class="device-top">Pocket Beats <i></i></span><span class="pads"></span></span></span>
+        <span class="caption"><strong>Pocket Beats</strong><span>Interactive beat pad</span></span>
+      </button>
+      <button class="project" data-kind="video" data-project="escape">
+        <span class="cover"><img src="media/escape.webp" width="960" height="540" alt="" loading="lazy"><span class="time"><svg aria-hidden="true"><use href="#play-icon"/></svg>0:08</span></span>
+        <span class="caption"><strong>Off Grid</strong><span>Travel edit concept</span></span>
+      </button>
+      <button class="project" data-kind="video" data-project="afterhours">
+        <span class="cover"><img src="media/afterhours.webp" width="960" height="540" alt="" loading="lazy"><span class="time"><svg aria-hidden="true"><use href="#play-icon"/></svg>0:08</span></span>
+        <span class="caption"><strong>Night Shift</strong><span>Music edit concept</span></span>
+      </button>
+      <button class="project" data-kind="code" data-project="palette">
+        <span class="cover palette-cover" aria-hidden="true"><span class="swatches"><i></i><i></i><i></i><i></i><i></i></span><b>Chroma</b></span>
+        <span class="caption"><strong>Chroma</strong><span>Palette generator</span></span>
+      </button>
+    </div>
+  </section>
+  <section id="services">
+    <div class="wrap block split">
+      <div><h2>What I do<span>.</span></h2><div class="subhead">Code meets cuts.</div></div>
+      <div class="offers">
+        <details open>
+          <summary>Vibe coding</summary>
+          <p>I build responsive landing pages, portfolios and small web apps. You bring the idea. I turn it into a working prototype, refine the interactions and get it online.</p>
+        </details>
+        <details>
+          <summary>CapCut editing</summary>
+          <p>I cut footage into short videos for Reels, Shorts and TikTok. I pick a strong opening, trim the pauses and time captions and sound effects to the action.</p>
+        </details>
+        <details>
+          <summary>Motion design</summary>
+          <p>I animate titles, transitions and product demos. For websites, I add movement to the controls and illustrations people interact with.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+  <section class="wrap block split" id="about">
+    <div class="about-art" aria-hidden="true"><img src="media/turn/beat00.webp" width="840" height="840" alt="" loading="lazy"><svg><use href="#spark"/></svg></div>
+    <div class="bio">
+      <h2>About me<span>.</span></h2>
+      <p>I’m Niranjan, a vibe coder and freelance video editor. My two favorite things to tweak are the feel of a button and the exact frame where a beat drops.</p>
+      <p>I work with code and CapCut. I like to start with a rough draft, share it early and shape the details with you.</p>
+      <a class="github" href="https://github.com/rniranjan15102007" target="_blank" rel="noopener noreferrer">Find me on GitHub</a>
+    </div>
+  </section>
+  <section id="contact">
+    <div class="wrap block split">
+      <div>
+        <h2>Let’s talk<span>.</span></h2>
+        <p>Need a website, a video edit or both? Tell me what you have in mind.</p>
+      </div>
+      <form name="contact" method="post" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="contact">
+        <label hidden>Leave blank<input name="bot-field"></label>
+        <label>Your name<input name="name" autocomplete="name" required maxlength="90"></label>
+        <label>Your email<input name="email" type="email" autocomplete="email" required maxlength="254"></label>
+        <label class="wide">Project details<textarea name="message" rows="4" required maxlength="3000" placeholder="What are we making?"></textarea></label>
+        <div class="wide send"><button class="pill primary" type="submit">Send message<svg aria-hidden="true"><use href="#message"/></svg></button><div class="feedback" role="status"></div></div>
+      </form>
+    </div>
+  </section>
+  </main>
+  <footer class="wrap"><a class="brand" href="#home"><img src="mark.svg" width="36" height="36" alt="">Niranjan<span>.</span></a>
+    <button id="motion" aria-pressed="false">Pause motion</button><a href="#home">Back to top</a>
+  </footer>
+  <dialog aria-labelledby="title">
+    <div class="dialog-top"><h2 id="title"></h2><button class="close" aria-label="Close project">×</button></div>
+    <div id="viewer"></div>
+    <p class="explanation"></p>
+  </dialog>
+</body>
+</html>

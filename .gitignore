@@ -1,0 +1,8 @@
+.netlify/
+node_modules/
+.openai/
+.env*
+.DS_Store
+*.blend1
+__pycache__/
+/render/
